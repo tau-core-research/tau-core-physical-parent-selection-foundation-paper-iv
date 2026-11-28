@@ -14,7 +14,7 @@ bridge are independently sourced; stationarity does not prove occupation.
 
 ## Physical Parent-Law Realization for a Common Tau Completion
 
-This private repository prepares the fourth manuscript in the Roman Tau Core
+This repository contains the fourth manuscript in the Roman Tau Core
 foundation sequence. Papers I--III respectively freeze the architecture,
 finite source sufficiency, and record transport. Paper IV owns the upstream
 question
@@ -39,8 +39,8 @@ owned source laws. The finite operator and its domain cannot be selected by
 the measured proton or gravitational hierarchy. The proposed reproductive
 scale no-go applies only to its flat-direction toy, not to every positive
 weak-gravity fitness law; Gaussian closure and QCWR selection are conditional
-mathematics, not offspring physics. See the corrected
-[universe-seed evolution packet](https://github.com/jolcsak/tau-core/tree/43e475215f8fc5bf35610b0f450e582f7de148f3/theory/universe_seed_evolution).
+mathematics, not offspring physics. See the
+[Tau Core theory working repository](https://github.com/tau-core-research/tau-core-theory).
 
 The theory repository's `experiments/finite_q_hierarchy/` now independently
 reproduces the finite-path spectrum, zero mode and residue, and implements
@@ -373,6 +373,8 @@ physical obligation.
 python3 scripts/reproduce.py
 ```
 
+Note on verification scope: the twenty `scripts/check_*.py` utilities are finite algebraic witness and JSON claim-ledger consistency checks (verifying rank, Schur-complement, counterpair, and claim-status invariants), rather than microscopic continuum or empirical derivations.
+
 Outputs:
 
 - `paperIV_submission_source/main.pdf`
@@ -450,9 +452,9 @@ This is a local manuscript/PDF update, not a publication or new empirical score.
 
 The manuscript now imports the `F16--F20` foundations blocker audit results from Technical Companions TD-0 and TD-I: Theorem `F18-T1` (sequential Schur positivity vs double-subtraction ghost creation) together with the once-counted reconstruction principle `OCSR-H1` (`lambda_min = +0.15975372 > 0` vs `PDSS-C1` and `D1`), Theorems `F17-T1` and `F17-T2` (two-sided nonlinear fold continuation on `(-0.02027049, +0.02905173)`, `0/10` coercive minima at `varepsilon = 1`, and disjoint stage relaxation under `G_slot = A_tau (I_4 (+) I_6)` with `SMSD-H1` vs `IGM-H1`), and `F19`/`F20-T1` (`S_4`-singlet star-row orientation `COCA-H1` and exact `tau`/`A_tau`-invariance of normalized parent ratios). Unrestricted `old-bare Tau` branch selection and the `k=4` vs `k=5` jet-carrier promotion boundary (`F6`) remain open.
 
-## Three-pillar closure and postulate-reduction update (2026-11-14)
+## $(\mathcal{A}_4,K_4)$ algebraic reduction and premise-inventory audit (2026-11-28)
 
-Foundation Paper IV (`paperIV_submission_source/main.tex`) integrates the 14 November 2026 upstream selection closure (`U1`, `U2`, `U4`, `F1`, `HOMOG-K4 H1--H4`): Chung's normalized Laplacian identity `Delta_hat_{K_4} = (4/3) P_perp = G_Cl` unifies raw spectral (`C2`) and unit-Clifford (`C1`) normalizations at `r_seed = 1/4` without Burg entropic barriers; pure-projector idempotence `Pi^2 = Pi` (`r_dot = 0`) proves `Gamma'_{1-loop}(1/4) < 0` is purely normal to `P_1(M_2(C))` with tangential `S^2` Hessian `+4 I_2 > 0`; local `S_4 x S_4` gauge symmetry enforces `kappa_dir^bare = 0` (`R4GATE-NATN1` closed); and the upstream ontic postulate count contracts to 1 (`POST-OCC-NU1`, `NATURE_LEVEL_CLOSURE = false`).
+Foundation Paper IV (`paperIV_submission_source/main.tex`) records the 28 November 2026 foundational audit (`D1--D3`, `C23--C31`): simplicial surface f-vector minimality `(4,6,4)` singles out `K_4`; Chung's normalized Laplacian equals the regular-simplex Gram matrix `Delta_hat_{K_4} = (4/3) P_perp = G_Cl` at uniform weight `r_seed = 1/4` (`C24`); pure-projector idempotence `Pi^2 = Pi` (`r_dot = 0`) restricts radial variations to the normal bundle of `P_1(M_2(C))`; assumed vertex-independent `S_4 x S_4` symmetry gives `kappa_dir^bare = 0` while continuum Regge/DEC Gamma-convergence remains `OPEN` (`C28`); `beta = 2` signature `(1,3)` is classified as a definitional convention (`C03`); and the former single-axiom `POST-OCC-NU1` shorthand is replaced by the explicit premise inventory and Section 16 Proof Ledger (`NATURE_LEVEL_CLOSURE = false`).
 
 ## 2026-11-26 Downstream Continuation — Unique $\mathbb{C}$ Local Tomography & 4D Chiral $\mathrm{Spin}(10)$ SMG (`Paper 29 v3.3.0` & `Paper 30 v1.7.0`)
 

@@ -4,9 +4,9 @@
     {
       "source": "paperIV_submission_source/main.tex",
       "role": "source",
-      "source_sha256": "667116965862d33629502ff370539dd74c6652796b246e5ddf571adbd8cffd40",
+      "source_sha256": "f317a43dc4d9c58d720e05a5d266660e61ecb55ec94c8c2926849d8a918741d2",
       "source_sha256_before_full_chain_20261110": "936b01e7cc3989cbcf77ff07a87011fb9a91fc0fe16ae55725eaa0636f22f8fc",
-      "current_source_update": "Three-pillar mathematical optimization & single-postulate reduction (U1-U4, F1-F4, COV-DIR, HOMOG-K4, V19 lock; 2026-11-14)",
+      "current_source_update": "Foundational corpus audit & explicit premise inventory (D1-D3, C23-C31; 2026-11-28)",
       "source_sha256_before_f16_f20_20261112": "c61083036f9c26b13828e92c04521f08f3bf41e5121327c860c83ad44e438ce8",
       "source_sha256_before_f33_f40_20261113": "0c9ae952218933bb217954d960594d16ef64e3ad0438d4dcda16a2ab080b64e0",
       "source_sha256_before_f41_f43_20261113": "940eb212f4497ba3fd56ba2528d9d8b8d61c25407ee1d72fea4b2cad076264f6",
